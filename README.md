@@ -6,7 +6,7 @@ This repository provides the complete dataset used in the study:
 
 “Multidimensional Data-Driven Multi-Objective Optimization for Prioritizing Liposomal Formulations with High Encapsulation Efficiency”
 
-The dataset was systematically compiled from liposome-related literature published before May 2026.
+"Literature_Derived_Liposome_Dataset" was systematically compiled from liposome-related literature published before May 2026.
 
 
 ## Citation
